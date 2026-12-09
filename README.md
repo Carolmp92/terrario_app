@@ -1,17 +1,26 @@
-# terrario_app
+# Terrario App
 
-A new Flutter project.
+Aplicación móvil para el cuidado de reptiles, anfibios y artrópodos:
+fichas de cuidados por especie, diario de parámetros del terrario
+y mapa de veterinarios de exóticos.
 
-## Getting Started
+## Tecnologías
 
-This project is a starting point for a Flutter application.
+- Flutter y Dart
+- SQLite (persistencia local, prevista)
+- OpenStreetMap (mapa, previsto)
+- Git y GitHub
 
-A few resources to get you started if this is your first Flutter project:
+## Requisitos
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter SDK instalado (`flutter doctor` sin errores)
+- Android Studio con el SDK de Android
+- Un móvil Android con depuración USB o un emulador
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Instalación y ejecución
+
+1. Clona el repositorio: `git clone https://github.com/TU_USUARIO/terrario_app.git`
+2. Entra en la carpeta: `cd terrario_app`
+3. Copia `.env.example` como `.env.local` y rellena tus valores
+4. Instala las dependencias: `flutter pub get`
+5. Ejecuta la app: `flutter run`
