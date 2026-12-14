@@ -49,4 +49,4 @@ app.*.map.json
 
 # Secretos y configuración local
 .env
-.env local
+.env.local
